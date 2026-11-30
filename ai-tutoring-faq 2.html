@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Productive AI Use in Tutoring: A Research-Informed FAQ</title>
+  <meta name="description" content="A research-informed FAQ by Jesse Rogers on productive AI use in tutoring, warning signs of overreliance, redirects toward understanding, and discipline-specific guidance.">
+  <meta name="author" content="Jesse Rogers">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <meta name="theme-color" content="#17324d">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17212b;
+      --muted: #3f4d5a;
+      --paper: #ffffff;
+      --page: #f3f5f7;
+      --navy: #17324d;
+      --blue: #005a9c;
+      --blue-dark: #003f70;
+      --line: #b8c2cc;
+      --soft: #e8eef3;
+      --answer: #f5f8fb;
+      --research: #f3f8f2;
+      --research-line: #2f6b3b;
+      --focus: #8a3ffc;
+      --max: 76rem;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.125rem;
+      line-height: 1.72;
+    }
+    a { color: var(--blue-dark); text-decoration-thickness: .12em; text-underline-offset: .15em; }
+    a:hover { text-decoration-thickness: .2em; }
+    a:focus-visible, summary:focus-visible {
+      outline: .2rem solid var(--focus);
+      outline-offset: .2rem;
+      border-radius: .15rem;
+    }
+    .skip-link {
+      position: absolute;
+      left: .75rem;
+      top: -5rem;
+      z-index: 20;
+      padding: .8rem 1rem;
+      background: #fff;
+      color: #000;
+      border: .18rem solid #000;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 700;
+    }
+    .skip-link:focus { top: .75rem; }
+    header {
+      background: var(--navy);
+      color: #fff;
+      border-bottom: .35rem solid #9fbad0;
+    }
+    .header-inner, main, footer .inner { width: min(calc(100% - 2rem), var(--max)); margin-inline: auto; }
+    .header-inner { padding: 3.5rem 0 3rem; }
+    .eyebrow {
+      margin: 0 0 .45rem;
+      color: #dceaf5;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .9rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    h1, h2, h3 { line-height: 1.22; text-wrap: balance; }
+    h1 { max-width: 17ch; margin: 0; font-size: clamp(2.2rem, 6vw, 4.1rem); }
+    .dek { max-width: 51rem; margin: 1rem 0 0; color: #f1f5f8; font-size: 1.22rem; }
+    main { padding: 2rem 0 4rem; }
+    nav[aria-label="FAQ contents"] {
+      margin: 0 0 2.25rem;
+      padding: 1.2rem 1.4rem;
+      background: var(--paper);
+      border: .1rem solid var(--line);
+      border-left: .4rem solid var(--navy);
+    }
+    nav h2 { margin: 0 0 .35rem; font-family: Arial, Helvetica, sans-serif; font-size: 1.25rem; }
+    nav ol { margin: .25rem 0 0; padding-left: 1.3rem; }
+    .principle {
+      margin: 0 0 2.5rem;
+      padding: 1.4rem 1.6rem;
+      background: var(--navy);
+      color: #fff;
+      border-radius: .2rem;
+    }
+    .principle p { margin: 0; font-size: 1.3rem; }
+    .faq-item { margin-block: 0 3.25rem; scroll-margin-top: 1rem; }
+    .faq-item > h2 {
+      margin: 0 0 1rem;
+      padding-bottom: .55rem;
+      border-bottom: .18rem solid var(--navy);
+      color: var(--navy);
+      font-size: clamp(1.65rem, 4vw, 2.35rem);
+    }
+    .panel { margin: 1rem 0; padding: 1.35rem 1.5rem; border: .1rem solid var(--line); background: var(--paper); }
+    .panel.answer { background: var(--answer); border-left: .4rem solid var(--blue); }
+    .panel.research { background: var(--research); border-left: .4rem solid var(--research-line); }
+    .panel h3 {
+      margin: 0 0 .7rem;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: .01em;
+    }
+    .panel p:first-of-type { margin-top: 0; }
+    .panel p:last-child, .panel ul:last-child { margin-bottom: 0; }
+    li + li { margin-top: .35rem; }
+    blockquote {
+      margin: 1rem 0;
+      padding: .8rem 1rem;
+      border-left: .3rem solid var(--navy);
+      background: #fff;
+      font-size: 1.12rem;
+    }
+    .support {
+      display: inline-block;
+      margin-bottom: .65rem;
+      padding: .2rem .55rem;
+      border: .1rem solid #285d34;
+      background: #fff;
+      color: #183c21;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .85rem;
+      font-weight: 700;
+    }
+    details {
+      margin-top: 1rem;
+      border-top: .1rem solid #9ca9a0;
+      padding-top: .8rem;
+    }
+    summary { cursor: pointer; color: var(--blue-dark); font-family: Arial, Helvetica, sans-serif; font-weight: 700; }
+    .source-list { padding-left: 1.25rem; }
+    .source-list cite { font-style: normal; }
+    .note { color: var(--muted); font-size: .98rem; }
+    footer { background: #e2e8ed; border-top: .1rem solid var(--line); }
+    footer .inner { padding: 2rem 0 2.5rem; }
+    footer h2 { margin-top: 0; font-size: 1.25rem; }
+    footer p { max-width: 65rem; }
+    abbr[title] { text-decoration-thickness: .08em; text-underline-offset: .12em; }
+    @media (max-width: 38rem) {
+      body { font-size: 1rem; line-height: 1.65; }
+      .header-inner { padding: 2.5rem 0 2rem; }
+      .panel { padding: 1.1rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      body { background: #fff; color: #000; font-size: 11pt; }
+      header { background: #fff; color: #000; border-bottom: 2pt solid #000; }
+      .dek, .eyebrow { color: #000; }
+      .principle { background: #fff; color: #000; border: 2pt solid #000; }
+      a { color: #000; }
+      details { display: block; }
+      details > * { display: block; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "name": "Productive AI Use in Tutoring: A Research-Informed FAQ",
+    "description": "Jesse Rogers' research-informed answers about productive AI use, overreliance, redirects toward understanding, and discipline-specific tutoring guidance.",
+    "author": {"@type": "Person", "name": "Jesse Rogers"},
+    "inLanguage": "en-US",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What are examples of productive AI use during tutoring?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Use AI to create opportunities for learning rather than substitutes for learning: customized practice, targeted explainers, guided self-explanation, additional problems, worked solutions after an attempt, and better questions or hints for tutors."}
+      },
+      {
+        "@type": "Question",
+        "name": "What red flags suggest overreliance on AI?",
+        "acceptedAnswer": {"@type": "Answer", "text": "The clearest warning sign is a large gap between the quality of submitted work and what a student can independently explain, reproduce, adapt, or apply."}
+      },
+      {
+        "@type": "Question",
+        "name": "What can tutors say to redirect students toward understanding?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Ask students to show their thinking, explain why they chose a step, predict the next step, or solve a changed version. The goal is to move from having an answer to understanding why it works."}
+      },
+      {
+        "@type": "Question",
+        "name": "What discipline-specific recommendations should tutors follow?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Tutors should identify the ability an assignment is meant to develop, then determine whether AI supports that ability or bypasses it. Mathematics and writing present different tool-use boundaries, but the same principle applies."}
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to the FAQ</a>
+  <header>
+    <div class="header-inner">
+      <p class="eyebrow">Research-informed tutoring practice</p>
+      <h1>Productive AI Use in Tutoring</h1>
+      <p class="dek">Four frequently asked questions, Jesse Rogers' answers, and what current learning science and AI-in-education research have to say.</p>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <nav aria-label="FAQ contents">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#productive-use">Productive AI use during tutoring</a></li>
+        <li><a href="#overreliance">Red flags for overreliance</a></li>
+        <li><a href="#redirect">Redirecting students toward understanding</a></li>
+        <li><a href="#disciplines">Discipline-specific recommendations</a></li>
+      </ol>
+    </nav>
+
+    <aside class="principle" aria-label="Central principle">
+      <p><strong>Central principle:</strong> Use AI to increase learning activity, not merely output quality. AI should scaffold cognition rather than substitute for it.</p>
+    </aside>
+
+    <article class="faq-item" id="productive-use">
+      <h2>1. What are examples of productive AI use during tutoring?</h2>
+      <section class="panel answer">
+        <h3 id="jesse-answer-1">Jesse's answer</h3>
+        <p>Use AI to <strong>create opportunities for learning rather than substitutes for learning</strong>.</p>
+        <ul>
+          <li>Create customized practice problems, games, examples, analogies, visualizations, or explainers targeted to a student's needs.</li>
+          <li>Ask a student to explain a concept or solution in their own words, then use AI to surface possible gaps or misconceptions for the tutor and student to examine together.</li>
+          <li>Generate additional practice at an appropriate level of difficulty.</li>
+          <li>Produce fully worked solutions that students compare with their own attempts, preferably only after they have first tried the problem.</li>
+          <li>Help tutors generate questions, hints, and alternative explanations rather than simply providing answers.</li>
+        </ul>
+        <blockquote>The practical test is simple: Does AI create more opportunities for the student to think, explain, practice, and receive feedback, or does it do that thinking for the student?</blockquote>
+      </section>
+      <section class="panel research">
+        <h3 id="research-1">What the research says</h3>
+        <span class="support">Strongly supported</span>
+        <p>Decades of learning-science research support <strong>self-explanation</strong>: students deepen understanding when they explain ideas, connect new information to what they already know, and expose gaps in their mental models. Research on worked examples likewise finds the greatest value when learners actively explain the reasoning instead of merely copying the procedure.</p>
+        <p>Recent AI studies support a human-mediated model. In the randomized <em>Tutor CoPilot</em> trial, tutors with AI support used more guiding questions and gave away fewer answers. Their students were 4 percentage points more likely to master topics overall, with a 9-point improvement among students working with lower-rated tutors.</p>
+        <p>However, not every AI tutor improves learning. A large university trial found that access to a course-integrated AI tutor displaced participation in existing learning activities and was associated with lower grades. Taken together, these findings suggest that <strong>pedagogical design, not the mere presence of AI, determines whether the tool augments or replaces learning</strong>.</p>
+        <details>
+          <summary>Research and follow-up reading</summary>
+          <ul class="source-list">
+            <li><cite>Vest et al., “Self-Explanation of Worked Examples Integrated in an Intelligent Tutoring System Enhances Problem Solving and Efficiency in Algebra.”</cite> <a href="https://files.eric.ed.gov/fulltext/ED623402.pdf">Read the paper (PDF)</a>.</li>
+            <li><cite>Harvard ABLConnect, “Self-Explanation (&amp; Think-Alouds),”</cite> with foundational references to Michelene Chi and related researchers. <a href="https://ablconnect.harvard.edu/self-explanation-think-alouds-research">Review the research summary</a>.</li>
+            <li><cite>Wang et al., “Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise.”</cite> <a href="https://arxiv.org/abs/2410.03017">Read the abstract and paper</a>.</li>
+            <li><cite>Kestin et al., “AI tutoring outperforms in-class active learning: an RCT.”</cite> <a href="https://www.nature.com/articles/s41598-025-97652-6">Read the study in Scientific Reports</a>.</li>
+            <li><cite>Liu et al., “The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement.”</cite> <a href="https://edworkingpapers.com/sites/default/files/ai26-1598.pdf">Read the working paper (PDF)</a>.</li>
+          </ul>
+        </details>
+      </section>
+    </article>
+
+    <article class="faq-item" id="overreliance">
+      <h2>2. What red flags suggest overreliance on AI?</h2>
+      <section class="panel answer">
+        <h3 id="jesse-answer-2">Jesse's answer</h3>
+        <p>The clearest warning sign is a <strong>large gap between the quality of a student's submitted work and what the student can independently explain, reproduce, or apply</strong>.</p>
+        <ul>
+          <li>Excellent work outside controlled settings but substantially weaker performance in proctored or live settings.</li>
+          <li>Correct answers without an ability to explain the reasoning behind them.</li>
+          <li>Difficulty solving a slightly altered version of a problem that the student previously completed correctly.</li>
+          <li>Polished or technically sophisticated work paired with weak conceptual understanding.</li>
+          <li>Dependence on AI for routine steps in which the student should be developing independent fluency.</li>
+        </ul>
+        <p>The concern is not simply that a student used AI. It is that <strong>the apparent performance may no longer be valid evidence of the student's competence</strong>.</p>
+      </section>
+      <section class="panel research">
+        <h3 id="research-2">What the research says</h3>
+        <span class="support">Principle supported; diagnosis requires caution</span>
+        <p>The literature supports concern about <strong>cognitive offloading</strong>, metacognitive monitoring, learner agency, and dependence. AI can reduce unnecessary effort productively, but excessive offloading can prevent students from practicing the cognitive operations that instruction is intended to develop.</p>
+        <p>A performance-understanding gap is therefore a legitimate instructional warning sign, but it is <strong>not proof of AI misuse</strong>. Anxiety, shallow studying, memorization, language barriers, or earlier instructional gaps can produce similar patterns. Tutors should respond by checking understanding, not by attempting to conduct an authorship investigation.</p>
+        <p>Useful checks include asking the student to explain a solution, reproduce a key step, solve a structurally similar problem, or predict what changes when one condition is altered. Failure on those checks reveals a learning need regardless of its cause.</p>
+        <details>
+          <summary>Research and follow-up reading</summary>
+          <ul class="source-list">
+            <li><cite>Wang et al., “Generative AI, Cognitive Offloading, and Learner Agency in Higher Education: A Scoping Review.”</cite> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13405335/">Read the open-access review</a>.</li>
+            <li><cite>Guo and Dong, “University students’ overreliance on generative AI feedback in the learning process.”</cite> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13752036/">Read the open-access study</a>.</li>
+            <li><cite>UNESCO, <em>Guidance for Generative AI in Education and Research</em>.</cite> <a href="https://unesdoc.unesco.org/ark:/48223/pf0000386693.locale=en">Read the guidance</a>.</li>
+          </ul>
+        </details>
+      </section>
+    </article>
+
+    <article class="faq-item" id="redirect">
+      <h2>3. What can tutors say to redirect students toward understanding?</h2>
+      <section class="panel answer">
+        <h3 id="jesse-answer-3">Jesse's answer</h3>
+        <p>Tutoring provides something AI cannot guarantee: a real-time check of whether a student can actually explain and use what they are learning. Rather than centering the conversation on prohibiting AI, tutors can redirect students with prompts such as:</p>
+        <ul>
+          <li><strong>“Show me how you're thinking about it.”</strong></li>
+          <li><strong>“Why did you choose that step?”</strong></li>
+          <li><strong>“Let's change the problem slightly. What would you do now?”</strong></li>
+          <li><strong>“Before we look at the solution, what do you think the next step should be?”</strong></li>
+        </ul>
+        <p>Students will eventually need to explain, apply, and demonstrate knowledge independently. Tutoring is a low-stakes place to practice doing that. The objective is not to catch students using AI; it is to move them from <strong>having an answer</strong> to <strong>understanding why the answer works</strong>.</p>
+      </section>
+      <section class="panel research">
+        <h3 id="research-3">What the research says</h3>
+        <span class="support">Strongly supported, with revised rationale</span>
+        <p>The redirection itself is well supported, but the strongest research-based rationale is not social discomfort or fear of appearing unprepared. It is the educational value of <strong>retrieval, self-explanation, formative questioning, metacognitive monitoring, and transfer</strong>.</p>
+        <p>Questions that ask students to explain, predict, adapt, or teach make their mental model visible. This gives the tutor evidence about what the student understands and gives the student practice retrieving and organizing knowledge. The <em>Tutor CoPilot</em> trial similarly associated stronger AI-supported tutoring with more guiding questions and fewer direct answers.</p>
+        <blockquote><strong>A compact tutoring rule:</strong> Ask before telling. Invite the student to explain it, predict it, change it, or teach it.</blockquote>
+        <details>
+          <summary>Research and follow-up reading</summary>
+          <ul class="source-list">
+            <li><cite>Chi et al. and related self-explanation research, summarized by Harvard ABLConnect.</cite> <a href="https://ablconnect.harvard.edu/self-explanation-think-alouds-research">Explore the summary and references</a>.</li>
+            <li><cite>Vest et al., algebra learning through self-explanation of worked examples.</cite> <a href="https://files.eric.ed.gov/fulltext/ED623402.pdf">Read the paper (PDF)</a>.</li>
+            <li><cite>Wang et al., <em>Tutor CoPilot</em>.</cite> <a href="https://arxiv.org/pdf/2410.03017">Read the full paper (PDF)</a>.</li>
+          </ul>
+        </details>
+      </section>
+    </article>
+
+    <article class="faq-item" id="disciplines">
+      <h2>4. What discipline-specific recommendations should tutors follow?</h2>
+      <section class="panel answer">
+        <h3 id="jesse-answer-4">Jesse's answer: serve as the moral and pedagogical compass</h3>
+        <p>Tutors should help students distinguish between <strong>using a tool</strong> and <strong>outsourcing the skill they are supposed to be learning</strong>. Where that boundary falls depends on the discipline.</p>
+        <p>In mathematics, students have long had access to capable tools such as scientific and graphing calculators, computer algebra systems, and applications that solve problems automatically. The central question is whether students understand the mathematics well enough to perform and explain the required reasoning when the tool is unavailable. Proctored assessments often make that distinction visible.</p>
+        <p>Generative AI creates a particularly important challenge in writing because it can perform much more of the intellectual production itself: generating arguments, organizing ideas, drafting prose, revising language, and producing complete essays. Students can therefore submit sophisticated-looking work without necessarily developing the underlying writing and reasoning skills.</p>
+        <p>That does not make AI inappropriate for writing. Brainstorming, feedback, questioning, critique, and revision can support learning. Having AI perform the central intellectual work can replace it.</p>
+        <blockquote>Ask: What ability is this assignment intended to develop, and is AI helping the student develop that ability or helping the student bypass it?</blockquote>
+      </section>
+      <section class="panel research">
+        <h3 id="research-4">What the research says</h3>
+        <span class="support">Directionally supported; avoid a simple math-versus-writing binary</span>
+        <p>The distinction is useful. Mathematics education has long negotiated the boundary between tool-assisted computation and conceptual understanding. Generative AI intensifies that question but does not create it.</p>
+        <p>Writing faces a broader change because language models can participate across the production chain, from ideation to polished prose. Research on higher-education assessment confirms that AI-generated work can display apparent subject knowledge, analysis, problem solving, and presentation skill, making submitted products weaker evidence of independent competence.</p>
+        <p>However, the literature does not justify concluding that AI is manageable in mathematics but inherently harmful in writing. Early evidence suggests that structured AI use in writing can support critical thinking when students remain responsible for evaluating evidence, critiquing outputs, revising deliberately, and reflecting on their choices. The critical question is <strong>which cognitive work is being offloaded</strong>.</p>
+        <p>A small MIT Media Lab study reported weaker neural connectivity, reduced recall, and lower ownership among participants who used an LLM for essay writing. The findings are relevant but should be treated as preliminary rather than definitive because of the limited sample and short experimental context.</p>
+        <details>
+          <summary>Research and follow-up reading</summary>
+          <ul class="source-list">
+            <li><cite>Ogunleye et al., “Higher education assessment practice in the era of generative AI tools.”</cite> <a href="https://arxiv.org/abs/2404.01036">Read the paper</a>.</li>
+            <li><cite>Luo, “A critical review of GenAI policies in higher education assessment.”</cite> <a href="https://www.tandfonline.com/doi/pdf/10.1080/02602938.2024.2309963">Read the open-access paper (PDF)</a>.</li>
+            <li><cite>Kosmyna et al., “Your Brain on ChatGPT.”</cite> <a href="https://www.media.mit.edu/publications/your-brain-on-chatgpt/">Review the MIT Media Lab publication page</a>.</li>
+            <li><cite>Hong, Vate-U-Lan, and Viriyavejakul, “Cognitive Offload Instruction with Generative AI.”</cite> <a href="https://journals.bilpubgroup.com/fls/article/view/114183">Read the study</a>.</li>
+          </ul>
+        </details>
+      </section>
+    </article>
+
+    <section aria-labelledby="bottom-line">
+      <h2 id="bottom-line">Bottom line for tutors</h2>
+      <p><strong>AI is probably helping when it creates more practice, explanation, feedback, questioning, and transfer. It is probably interfering when it allows a student to avoid those activities while still producing polished work.</strong></p>
+      <p>“Serve as the moral compass” does not require tutors to police technology. It means protecting the student's active role in learning, being transparent about course and institutional expectations, and continually returning attention to the knowledge or skill the student is there to develop.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="inner">
+      <h2>About this page</h2>
+      <p>Prepared as a research-informed FAQ by Jesse Rogers. This page summarizes an evolving evidence base and is intended for educational discussion, not as a substitute for an institution's academic-integrity policy or an instructor's directions.</p>
+      <p class="note"><strong>Accessibility:</strong> This document uses semantic landmarks and headings, keyboard-visible focus, a skip link, high-contrast color combinations, responsive text, reduced-motion support, descriptive link text, and structured <abbr title="JavaScript Object Notation for Linked Data">JSON-LD</abbr> FAQ metadata. It contains no tracking scripts, external fonts, or essential visual-only information.</p>
+    </div>
+  </footer>
+</body>
+</html>
